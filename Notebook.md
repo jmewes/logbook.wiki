@@ -1,4 +1,4 @@
-A common practice in the world of engineering is to keeop a paper-based engineering logbook.
+A common practice in the realm of engineering is to keep a paper-based engineering logbook.
 
 ## Table of contents
 
