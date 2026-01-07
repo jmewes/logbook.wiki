@@ -1,3 +1,18 @@
+A common practice in the world of engineering is to keeop a paper-based engineering logbook.
 
+## Table of contents
 
-Paper-based engineering notebook
+...
+
+## Tasks
+
+...
+
+## Back cover
+
+...
+
+## References
+
+- [It's a naughty engineer who neglects his/her logbook | Paul Keisch | linkedin.com](https://www.linkedin.com/pulse/its-naughty-engineer-who-neglects-hisher-logbook-paul-keisch/)
+- [logbook-how-to | Dr. Donald Elger | youtube.com](https://www.youtube.com/watch?v=jv3i_aQp4Ug)
